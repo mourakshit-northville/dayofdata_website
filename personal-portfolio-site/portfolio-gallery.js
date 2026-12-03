@@ -367,7 +367,7 @@
       const selected=selector?.value||"All events";
       visible=items.filter(i=>selected==="All events"||i.group===selected);
       const count=document.querySelector("[data-added-count]");
-      if(count)count.textContent=selected==="Enterprise Search & Discovery 2026 · Washington, DC"?visible.length+" conference photographs":visible.length+" photographs";
+      if(count)count.textContent=selected==="Enterprise Search & Discovery 2026 · Washington, DC"?visible.length+" conference photographs":visible.length+(visible.length===1?" photograph":" photographs");
       list.replaceChildren();
       visible.forEach((it,i)=>{
         const fig=document.createElement("figure"),btn=document.createElement("button");
