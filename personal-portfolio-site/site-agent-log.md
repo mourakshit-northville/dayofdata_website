@@ -170,3 +170,8 @@ This file is the durable operating log for the MouRakshit.com site agent.
 - Added the same three articles and seven earlier publications to the Michigan Data & AI reading list. Linked the collection from the community homepage and Resources page.
 - The [personal portfolio update](https://github.com/mourakshit-northville/dayofdata_website/pull/58) merged as `b58bd1649445a7fae5165fddb4af526c00cefcb3`. The [Michigan update](https://github.com/mourakshit-northville/michigan-data-ai-community/pull/18) merged as `556ba422587d860cd44b4ed776241a522e7a756a`. Vercel marked both production deployments ready (`dpl_FmHBS86jyGETbJCAnqUYu8xSfwbk` and `dpl_9oQCEdYLfJaZcYgvNEEP4y5BU9D5`).
 - Both homepages and updated reading pages returned HTTP 200. In the browser, the [personal archive](https://www.mourakshit.com/writing/) displayed 30 articles and a search for Zerobus returned its article. The [Michigan collection](https://michigandataai.org/writing.html#databricks) displayed all 12 Databricks articles with the three newest first, followed by its 18 LinkedIn articles.
+
+## 2026-12-03 — Genie ZeroOps article
+
+- Added [How Genie ZeroOps investigates pipeline problems](https://community.databricks.com/t5/community-articles/how-genie-zeroops-investigates-pipeline-problems/td-p/178629) to the top of Recent Writing and the searchable writing archive. The archive now has 31 article cards. The Michigan Data & AI reading list includes the same article in its 13-item Databricks Community section.
+- Checked the published article title, MouR byline and permalink against the Community post. The archive uses the article’s December 3 publication date.
