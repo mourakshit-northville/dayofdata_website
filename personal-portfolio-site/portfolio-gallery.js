@@ -6,6 +6,7 @@
   // Verified in GitHub's 32-photo upload branch and merged into production main.
   // This manifest avoids depending on unauthenticated GitHub API requests.
   const verifiedUploads=[
+    {"src": "/assets/gallery/uploads/great-lakes-summit-2026-group.jpg", "group": "Great Lakes Data, AI & Analytics Summit 2026 · Troy", "caption": "Mou Rakshit with attendees at the Great Lakes Data, AI & Analytics Summit · Microsoft Fabric Real-Time Intelligence and GenAI · Troy Marriott, Troy, Michigan · April 9, 2026", "eventDate": "2026-04-09", "uploaded": true, "showCaption": true},
     {"src": "/assets/gallery/uploads/IMG_8561.jpeg", "group": "Enterprise Search & Discovery 2026 · Washington, DC", "caption": "Conversational Search, Governed Data Discovery, and Quality Research · November 17, 2026", "uploaded": true, "showCaption": true},
     {"src": "/assets/gallery/uploads/IMG_8562.jpeg", "group": "Enterprise Search & Discovery 2026 · Washington, DC", "caption": "Conference presentation at Enterprise Search & Discovery 2026 · November 17, 2026", "uploaded": true, "showCaption": true},
     {"src": "/assets/gallery/uploads/IMG_8563.jpeg", "group": "Enterprise Search & Discovery 2026 · Washington, DC", "caption": "Conference presentation at Enterprise Search & Discovery 2026 · November 17, 2026", "uploaded": true, "showCaption": true},
@@ -261,6 +262,7 @@
     "/assets/gallery/uploads/womenindata1.jfif",
     "/assets/gallery/uploads/dayofdatadetroit4.jfif",
     "/assets/gallery/uploads/dayofdatadetroit5.jfif",
+    "/assets/gallery/uploads/great-lakes-summit-2026-group.jpg",
     "/assets/events/2026-10-21-southfield-genie/southfield-genie-8378.webp",
     "/assets/day-of-data-detroit-2026-databricks-genie-clear.webp",
     "/assets/gallery/uploads/dayofdatadetroit2.jfif",
@@ -376,7 +378,12 @@
         fig.appendChild(btn);fig.appendChild(cap);list.appendChild(fig);
       });
     }
-    if(selector&&new URLSearchParams(window.location.search).get("event")==="enterprise-search-discovery-2026")selector.value="Enterprise Search & Discovery 2026 · Washington, DC";
+    const eventGroups={
+      "enterprise-search-discovery-2026":"Enterprise Search & Discovery 2026 · Washington, DC",
+      "great-lakes-summit-2026":"Great Lakes Data, AI & Analytics Summit 2026 · Troy"
+    };
+    const requestedEvent=new URLSearchParams(window.location.search).get("event");
+    if(selector&&eventGroups[requestedEvent])selector.value=eventGroups[requestedEvent];
     if(selector)selector.onchange=render;render();
   }
   // Render immediately from the verified manifest, even when GitHub's API is slow or rate-limited.
