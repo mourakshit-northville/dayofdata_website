@@ -175,3 +175,10 @@ This file is the durable operating log for the MouRakshit.com site agent.
 
 - Added [How Genie ZeroOps investigates pipeline problems](https://community.databricks.com/t5/community-articles/how-genie-zeroops-investigates-pipeline-problems/td-p/178629) to the top of Recent Writing and the searchable writing archive. The archive now has 31 article cards. The Michigan Data & AI reading list includes the same article in its 13-item Databricks Community section.
 - Checked the published article title, MouR byline and permalink against the Community post. The archive uses the article’s December 3 publication date.
+
+## 2026-12-04 — Genie Agent best-practices article
+
+- Verified the published title, MouR byline and article body for [Databricks Genie Agent Best Practices: Data, Metric Views, Security, and Testing](https://community.databricks.com/t5/genie-hub/databricks-genie-agent-best-practices-data-metric-views-security/m-p/178744#M171); all 12 Community illustrations loaded.
+- Added the December 4 publication to the top of Recent Writing and the searchable Writing archive, which now contains 32 article cards. Added the same article to the Michigan Data & AI reading list, bringing its Databricks section to 14 articles.
+- Personal portfolio [PR #62](https://github.com/mourakshit-northville/dayofdata_website/pull/62) and Michigan [PR #21](https://github.com/mourakshit-northville/michigan-data-ai-community/pull/21) contain the publication updates. The verified preview commits are `55c70bb0cf11e91ffd05d8b2eb0153d2c43bd522` and `a9c531373e9a7fff246e1c4da1be60436288b201`.
+- Both Vercel previews reached READY. Changed pages and linked styles returned HTTP 200, with the exact title, date, permalink, correct counts and no duplicate topic. Production verification is recorded in the publication task outcome.
