@@ -187,3 +187,11 @@ This file is the durable operating log for the MouRakshit.com site agent.
 
 - Moved the completed December 3 session into the speaking page’s recording collection, retaining its existing section link and [event agenda](https://luma.com/qrunv1d6). Updated the homepage’s December 3 label and callout.
 - Both pages link to [Mou’s Session 1 at 32:33](https://www.youtube.com/watch?v=isAUJ7blYLs&t=1953s). The November recordings retain their own dates and links.
+
+
+## 2026-12-06 — Genie Agent Best Practices recording
+
+- Mou supplied the public recording https://youtu.be/UdCRNSPIzc8 and explicitly requested adding it to both websites. Public YouTube metadata confirms the title, Mou Rakshit channel, December 6 publication, public visibility and 38:19 duration.
+- Added a newest-first card on the Speaking & recordings page, using the existing 1280×720 YouTube thumbnail at https://i.ytimg.com/vi/UdCRNSPIzc8/maxresdefault.jpg. Featured the recording in the homepage callout and date highlight. The December 3 DP-800 replay and all other recording cards remain in the archive.
+- Described this as a recorded presentation, without treating the future December 14 community event as completed. The summary covers format assistance, entity matching, shared context, Unity Catalog permissions, Unity Gateway, evaluation and the project portfolio example.
+- Source validation: unique section IDs, correct video and thumbnail URLs, retained earlier recordings, and clean diff checks. Branch: portfolio-2026-12-06-genie-recording. Preview, pull-request and final production verification are recorded in the associated pull request.
