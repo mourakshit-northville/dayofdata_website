@@ -195,3 +195,10 @@ This file is the durable operating log for the MouRakshit.com site agent.
 - Added a newest-first card on the Speaking & recordings page, using the existing 1280×720 YouTube thumbnail at https://i.ytimg.com/vi/UdCRNSPIzc8/maxresdefault.jpg. Featured the recording in the homepage callout and date highlight. The December 3 DP-800 replay and all other recording cards remain in the archive.
 - Described this as a recorded presentation, without treating the future December 14 community event as completed. The summary covers format assistance, entity matching, shared context, Unity Catalog permissions, Unity Gateway, evaluation and the project portfolio example.
 - Source validation: unique section IDs, correct video and thumbnail URLs, retained earlier recordings, and clean diff checks. Branch: portfolio-2026-12-06-genie-recording. Preview, pull-request and final production verification are recorded in the associated pull request.
+
+## 2026-12-06 — Add the focused Genie Agent review alongside the detailed recording
+
+- Mou supplied the new public video https://youtu.be/njJIxFz_j2M and requested that both recordings remain available. YouTube metadata confirms the published title, public visibility, December 6 publication and 25:05 duration.
+- Added the new 25-minute focused review with its original 1280×720 YouTube thumbnail, without alteration. Labeled the existing https://youtu.be/UdCRNSPIzc8 recording as the more detailed 38:19 explanation.
+- Separated the December 6 publication date from the December 14 Genie community presentation date. The recording is described as prepared for that presentation, not as a replay of an event that has already happened.
+- Preserved existing recordings, links, layout and images. Source validation checks both video IDs, distinct durations, unique section IDs, valid links and the unchanged thumbnail. Preview and production verification are recorded in the associated pull request and task receipt.
