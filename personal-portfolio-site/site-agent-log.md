@@ -182,3 +182,8 @@ This file is the durable operating log for the MouRakshit.com site agent.
 - Added the December 4 publication to the top of Recent Writing and the searchable Writing archive, which now contains 32 article cards. Added the same article to the Michigan Data & AI reading list, bringing its Databricks section to 14 articles.
 - Personal portfolio [PR #62](https://github.com/mourakshit-northville/dayofdata_website/pull/62) and Michigan [PR #21](https://github.com/mourakshit-northville/michigan-data-ai-community/pull/21) contain the publication updates. The verified preview commits are `55c70bb0cf11e91ffd05d8b2eb0153d2c43bd522` and `a9c531373e9a7fff246e1c4da1be60436288b201`.
 - Both Vercel previews reached READY. Changed pages and linked styles returned HTTP 200, with the exact title, date, permalink, correct counts and no duplicate topic. Production verification is recorded in the publication task outcome.
+
+## 2026-12-05 — DP-800 Encore recording
+
+- Moved the completed December 3 session into the speaking page’s recording collection, retaining its existing section link and [event agenda](https://luma.com/qrunv1d6). Updated the homepage’s December 3 label and callout.
+- Both pages link to [Mou’s Session 1 at 32:33](https://www.youtube.com/watch?v=isAUJ7blYLs&t=1953s). The November recordings retain their own dates and links.
