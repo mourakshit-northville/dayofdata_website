@@ -388,7 +388,9 @@
   }
   // Render immediately from the verified manifest, even when GitHub's API is slow or rate-limited.
   const initial=audienceFirst([...curated,...verifiedUploads]);
-  initRotator(initial.filter(p=>!/session-card/.test(p.src)));
+  // The new in-person group leads the homepage; the meeting screenshot stays at the gallery bottom.
+  const openingPhoto={src:"/assets/gallery/uploads/past-event-group.webp",group:"Learning together",caption:"A group moment from a past learning event.",showCaption:true};
+  initRotator([openingPhoto,...initial.filter(p=>!/session-card/.test(p.src))]);
   initGallery(initial);
 
 
