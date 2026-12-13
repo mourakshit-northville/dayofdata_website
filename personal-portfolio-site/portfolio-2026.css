@@ -102,3 +102,8 @@
 .photo-grid .enterprise-search-photo{align-self:start}
 .photo-grid .enterprise-search-photo .gallery-photo-open img{display:block;width:100%;max-width:100%;height:auto;max-height:none;object-fit:contain}
 
+
+/* Full-size gallery highlights retain the original image proportions. */
+.featured-event-photo{margin:0}
+.featured-event-photo img{display:block;width:100%;max-width:100%;height:auto;border-radius:8px}
+.featured-event-photo figcaption{margin-top:12px;color:#475650;font-size:16px}
