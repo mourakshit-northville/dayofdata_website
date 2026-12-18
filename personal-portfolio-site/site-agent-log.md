@@ -210,3 +210,8 @@ This file is the durable operating log for the MouRakshit.com site agent.
 - Replaced the gallery contents with a private-access notice, removed the homepage slideshow and stage photograph, and retired the public catalogue/GitHub fallback. Public professional text, recordings, the existing headshot and promotional/technical graphics remain.
 - Added an explicit public build into `dist/`, excluding 82 original/gallery/event photographs, the retired script, photo inventory and all maintenance/build source files. Original photo bytes remain intact for private-storage migration.
 - Account creation and approval are not yet enabled. Source history and old deployed copies require separate containment. This entry records local preparation only, not a deployment or a completed authentication system.
+
+
+## 2026-12-18 — Restore public gallery access for MVP review
+
+Mou reversed the private-gallery request and asked to keep both websites' galleries public through January 15, 2027. Restore the previous public photo pages, slideshows, catalogue and image files. Suspend authentication/private-storage work. Keep the review window in SITE_AGENT.md and revisit privacy with Mou afterward.
