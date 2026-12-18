@@ -35,13 +35,16 @@ Use reliable public evidence, prioritizing first-party sources:
 - Preserve Mou's natural voice; avoid generic hype and exaggerated claims.
 - New posts should be curated rather than dumping every social update onto the homepage. Prioritize substantive technical and community content.
 
-## Image rules
-- Preserve the original profile photo unless Mou explicitly supplies a replacement.
-- Preserve verified FabCon imagery currently used on the site.
-- For Day of Data Detroit, use only the corrected clean WebP assets already in the repository.
-- Do not generate synthetic event photos or replace real event photos with stock imagery.
-- Do not crop or stretch the profile or Detroit photos.
-- Before publishing a new image, verify that it renders correctly and is not corrupted.
+## Photo privacy rules — user instruction, December 18, 2026
+- Photo galleries require visitor authentication and Mou's explicit approval. Registering an account alone must never grant photo access.
+- Keep the rest of the site public: professional text, articles, event listings, recordings, contact details, the existing headshot, logos and promotional graphics.
+- Do not publish gallery originals, thumbnails, photo manifests, event-photo duplicates, or home-page slideshows in a static/public folder.
+- Do not restore public GitHub API image discovery or the retired `portfolio-gallery.js` catalogue.
+- Store new gallery uploads only in the configured private storage service after it has been provisioned. Every image request must check identity and current approval server-side; revocation must block new requests.
+- Until account-based access is operational, keep the gallery closed with the private-access notice. Do not add a cosmetic login screen or claim authentication is active.
+- Preserve the original profile photo unless Mou explicitly supplies a replacement. Do not generate synthetic event photos or alter originals.
+- The public build uses an explicit asset allowlist in `private-gallery-assets.json`. Never add a gallery photo to that allowlist. Test direct URLs as well as page content before publishing.
+- Existing images remain in the source tree temporarily for a lossless private-storage migration. This is not a claim that public Git history or old deployed copies are private. Address those separately without changing unrelated Day of Data content.
 
 ## Safe update workflow
 1. Read this file and site-agent-log.md.
@@ -69,7 +72,7 @@ Use reliable public evidence, prioritizing first-party sources:
 - Large visual redesigns.
 - Deleting established professional history.
 - Replacing the primary profile image.
-- Removing verified conference/event evidence.
+- Removing verified conference/event descriptions or links. Photo visibility must follow the privacy rules above.
 - Publishing unverified client-confidential information.
 - Adding personal/private information.
 - Making claims based only on inferred intent or memory.
@@ -83,10 +86,10 @@ The site is a personal-brand site for an enterprise Data + AI architect, speaker
 - Site source: personal-portfolio-site/
 - Hosting: Vercel via the repository main branch
 
-## 2026-10-27 portfolio content contract
-- The personal portfolio source is `personal-portfolio-site/`, independent from the Day of Data event website located elsewhere in the repository. Do not label the personal portfolio's entire gallery as Day of Data Detroit.
-- Main writing page: `writing.html`. Main recorded sessions page: `speaking.html`. Public photo gallery: `gallery.html`; home slideshow: `portfolio-gallery.js` included from `index.html`.
-- User uploads ALL conference / user-group / speaking images to just ONE directory: `personal-portfolio-site/assets/gallery/uploads/`. Preserve original images and group them only by confirmed event evidence; unlabeled `IMG_*` images remain under Unsorted uploads.
-- When new user photo batches are merged into `main`, update `verifiedUploads` in `portfolio-gallery.js` with their filenames and event categories so the gallery works without GitHub API access. Auto-discovery through GitHub public API is fallback only.
-- The original current profile picture must not be replaced until Mou supplies a replacement. Avoid artificial event imagery and do not over-enlarge blurry thumbnails.
-- Keep newly published LinkedIn and Databricks Community articles, FabCon Barcelona insights, recordings and dates current by direct permalinks, with periodic substantive changes documented in site-agent-log.md.
+## Portfolio content contract
+- The personal portfolio source is `personal-portfolio-site/`, independent from the Day of Data event website located elsewhere in the repository. Changes here must not alter that separate site.
+- Main writing page: `writing.html`. Main recorded sessions page: `speaking.html`. Private photo-gallery entry: `gallery.html`.
+- The former public upload directory and automatic `verifiedUploads` catalogue are retired for publication. New source files are not permission to publish photographs.
+- Group private photographs only by confirmed event evidence and preserve original bytes during migration. Do not upload new photos to the public repository.
+- Build production with `npm run build` and deploy only `dist/`. Deploying the source directory would expose legacy photographs and is prohibited.
+- Keep published articles, recordings, event descriptions and their verified dates current by direct permalinks. Record substantive changes in `site-agent-log.md`.

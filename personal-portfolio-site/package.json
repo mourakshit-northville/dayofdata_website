@@ -1,0 +1,12 @@
+{
+  "name": "mou-rakshit-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build-public-site.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

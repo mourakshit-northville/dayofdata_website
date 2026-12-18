@@ -202,3 +202,11 @@ This file is the durable operating log for the MouRakshit.com site agent.
 - Added the new 25-minute focused review with its original 1280×720 YouTube thumbnail, without alteration. Labeled the existing https://youtu.be/UdCRNSPIzc8 recording as the more detailed 38:19 explanation.
 - Separated the December 6 publication date from the December 14 Genie community presentation date. The recording is described as prepared for that presentation, not as a replay of an event that has already happened.
 - Preserved existing recordings, links, layout and images. Source validation checks both video IDs, distinct durations, unique section IDs, valid links and the unchanged thumbnail. Preview and production verification are recorded in the associated pull request and task receipt.
+
+
+## 2026-12-18 — Private photo galleries: containment prepared
+
+- Mou requested photo galleries only behind visitor sign-in and her approval, while keeping the rest of both websites public. This supersedes the earlier automatic public-photo publication instructions.
+- Replaced the gallery contents with a private-access notice, removed the homepage slideshow and stage photograph, and retired the public catalogue/GitHub fallback. Public professional text, recordings, the existing headshot and promotional/technical graphics remain.
+- Added an explicit public build into `dist/`, excluding 82 original/gallery/event photographs, the retired script, photo inventory and all maintenance/build source files. Original photo bytes remain intact for private-storage migration.
+- Account creation and approval are not yet enabled. Source history and old deployed copies require separate containment. This entry records local preparation only, not a deployment or a completed authentication system.

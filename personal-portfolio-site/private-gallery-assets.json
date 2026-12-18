@@ -1,0 +1,424 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Private photo migration inventory. This file and listed protected assets must never be copied to the public build.",
+  "publicAssets": [
+    "assets/headshots/profile_pic_mou.jpg",
+    "assets/profile-original.jpg",
+    "assets/fabcon-2025-session-card.webp",
+    "assets/graph-patterns.png",
+    "assets/ontology-landscape.png",
+    "assets/ontology-timeline.png"
+  ],
+  "protectedAssets": [
+    {
+      "path": "assets/day-of-data-detroit-2026-01.jpg",
+      "bytes": 9558,
+      "sha256": "2ef7ed6c8e70ce4e626b459105946b88ba6642fa1d39d20ab60d7a79d4a05f5c"
+    },
+    {
+      "path": "assets/day-of-data-detroit-2026-02.jpg",
+      "bytes": 10782,
+      "sha256": "80121a2baa1ea9fd4e600f5717a8d3fa9ed2fa522572d318a0c42cd33fccbb6d"
+    },
+    {
+      "path": "assets/day-of-data-detroit-2026-03.jpg",
+      "bytes": 12438,
+      "sha256": "412a414cfd92e84582d5f4e8cafbbadb96486e38b3bd2c57f39153f4dd9d47f7"
+    },
+    {
+      "path": "assets/day-of-data-detroit-2026-04.jpg",
+      "bytes": 13311,
+      "sha256": "e2eb57d7885dad113e1ef19cd35516dcc2ebf91efb1408c54faafe103c97c4c5"
+    },
+    {
+      "path": "assets/day-of-data-detroit-2026-10.jpg",
+      "bytes": 9492,
+      "sha256": "e4e258d21b276eb4b6c18b2457fab169fb47723ad2bac0d9c26befe8b54e3c28"
+    },
+    {
+      "path": "assets/day-of-data-detroit-2026-audience-clear.webp",
+      "bytes": 11596,
+      "sha256": "05dbd2bdb64ce1d0498acc2abe7b98fe29f07eb5daefbbb127cf9915ee409843"
+    },
+    {
+      "path": "assets/day-of-data-detroit-2026-community-group-clear.webp",
+      "bytes": 12174,
+      "sha256": "9a59d4ef0b82820c088cb0deefdc8fa18e38604b3dc03b07551928ae77e57c92"
+    },
+    {
+      "path": "assets/day-of-data-detroit-2026-databricks-genie-clear.webp",
+      "bytes": 7014,
+      "sha256": "d5f4aeb5b6d57a16e045889f448f6baa277ed28c9a9a89e3dfdb8194e1bd6612"
+    },
+    {
+      "path": "assets/day-of-data-detroit-2026-photo-wall.jpg",
+      "bytes": 7539,
+      "sha256": "0b7bcbaa66af2403058753c5f98c1cb6e2db835501263d7f85c99ccfa37b7935"
+    },
+    {
+      "path": "assets/day-of-data-detroit-2026-speaker-clear.webp",
+      "bytes": 7988,
+      "sha256": "83b34e2e201b6240fa72ec76d56a2cf4f49852a8af44476ac6f0461b67f80825"
+    },
+    {
+      "path": "assets/events/2026-10-21-southfield-genie/southfield-genie-8372.webp",
+      "bytes": 144544,
+      "sha256": "17f3877191b43b624f6ec4bbb36ddf49a15da68e41c3fcfc9aa19329e2b2d01a"
+    },
+    {
+      "path": "assets/events/2026-10-21-southfield-genie/southfield-genie-8373.webp",
+      "bytes": 161514,
+      "sha256": "b19559c0231a76d1bab72575bc8145c4f2e1bea726863ac9856ce07fc69c9c03"
+    },
+    {
+      "path": "assets/events/2026-10-21-southfield-genie/southfield-genie-8377.webp",
+      "bytes": 211858,
+      "sha256": "4576b472039e989c8465105248e1da3cd98d9fc201a315e66cbc079a0b1b8cfa"
+    },
+    {
+      "path": "assets/events/2026-10-21-southfield-genie/southfield-genie-8378.webp",
+      "bytes": 192214,
+      "sha256": "0f6cd5adba4b7841806eb4aa081ef931af02beb9cd99a64c6e01b3f48d685531"
+    },
+    {
+      "path": "assets/events/2026-10-21-southfield-genie/southfield-genie-8383.webp",
+      "bytes": 259264,
+      "sha256": "791512e9703603867faf1ccee0ed085f7005e20d807182f6d58aeec5008ae1e9"
+    },
+    {
+      "path": "assets/events/2026-10-21-southfield-genie/southfield-genie-8387.webp",
+      "bytes": 192462,
+      "sha256": "df2de6a77a9ca5fc9f4038d3a2c5c93653be51040039ce2f29d82618fe235cdb"
+    },
+    {
+      "path": "assets/events/2026-10-30-mitechcon-oakland/mitechcon-conference-backdrop.webp",
+      "bytes": 141336,
+      "sha256": "98e25e8309b8800a3d47d6362c3aee648c8ebb02e8cf55f1b5b395db0a709a1a"
+    },
+    {
+      "path": "assets/events/2026-10-30-mitechcon-oakland/mitechcon-conference-portrait.webp",
+      "bytes": 57336,
+      "sha256": "604726597c7d3161c49062076a3e597edc9c14070767a36b8362038d98df63c9"
+    },
+    {
+      "path": "assets/events/2026-10-30-mitechcon-oakland/mitechcon-discussion.webp",
+      "bytes": 59126,
+      "sha256": "d6fe187c1fe5c2a8d62119c08f6813489c599943e9a5a5b9ec8d72b025d49fb5"
+    },
+    {
+      "path": "assets/events/2026-10-30-mitechcon-oakland/mitechcon-genie-demo.webp",
+      "bytes": 54470,
+      "sha256": "34b63367d031c972aa320a520e3b473628b4512f639f3f0219a0a8f3acbdc7b1"
+    },
+    {
+      "path": "assets/events/2026-10-30-mitechcon-oakland/mitechcon-group-photo.webp",
+      "bytes": 56678,
+      "sha256": "3cca48389ac934077e339c61c9b8f5506c5cca51a26abd829738b160f33a3d92"
+    },
+    {
+      "path": "assets/events/2026-10-30-mitechcon-oakland/mitechcon-platform-architecture.webp",
+      "bytes": 14102,
+      "sha256": "85b045b6235a04e1048a1e6ad9a36cec63d70b88517c487ebe7b71d9bf013e24"
+    },
+    {
+      "path": "assets/events/2026-10-30-mitechcon-oakland/mitechcon-podium-demo.webp",
+      "bytes": 110638,
+      "sha256": "d131d631a0bc3f5883673a3b42196a6cc7694d6d4d7b71a20c61c0e7c6e5a414"
+    },
+    {
+      "path": "assets/events/2026-10-30-mitechcon-oakland/mitechcon-session-stage.webp",
+      "bytes": 79580,
+      "sha256": "6cbbbbc79397e7eeb02c0fb202c001629e07795a5de29f6162a6f5056330f673"
+    },
+    {
+      "path": "assets/events/2026-10-30-mitechcon-oakland/mitechcon-speaking-podium.webp",
+      "bytes": 102478,
+      "sha256": "11a8a9d35a83464326dcfe2aeb59d5b6f4fb495540dc88db8e04658adea11d11"
+    },
+    {
+      "path": "assets/fabcon-2025-ballroom-board.webp",
+      "bytes": 10496,
+      "sha256": "c906222702e914dfb58d9e60a4049216e8fd7b5e25c4aa770a41e244b37ab931"
+    },
+    {
+      "path": "assets/fabcon-2025-ballroom-schedule.webp",
+      "bytes": 12356,
+      "sha256": "735815756dd39cfb801867ac3d3a18cc521a45f3372cd58cea449c986fe15629"
+    },
+    {
+      "path": "assets/fabcon-2025-session-details.webp",
+      "bytes": 7710,
+      "sha256": "e960747bd27ffcf54824803bea8ed0cba3bc40d79246e6e935a0f7fca9746dd7"
+    },
+    {
+      "path": "assets/fabcon-2025-stage.webp",
+      "bytes": 11928,
+      "sha256": "04a4646ffc4d962074dd624520ab6f57dbca99e2bb3e29a0d0f871c813993413"
+    },
+    {
+      "path": "assets/gallery/uploads/IMG_5100.jpg",
+      "bytes": 4456518,
+      "sha256": "9676c6ab0f41abd6052769bebb13727f790564e305e6d4f9f79871c7f13cef3e"
+    },
+    {
+      "path": "assets/gallery/uploads/IMG_5120.jpg",
+      "bytes": 3209757,
+      "sha256": "e27190906eec3eeef9fc3bfa7471b648213c7414a5fd500805b270a0850293d9"
+    },
+    {
+      "path": "assets/gallery/uploads/IMG_5252.jpg",
+      "bytes": 4963580,
+      "sha256": "8551e65318d7ef6a824a23dfa6349a2c00e27b5a481d6da0f4851b087796e5ce"
+    },
+    {
+      "path": "assets/gallery/uploads/IMG_5286.jpg",
+      "bytes": 5393664,
+      "sha256": "5f995d491fd310d0ffd189a568b58d5023fd7fc0d9a34e019ec5e3a69bda7b6f"
+    },
+    {
+      "path": "assets/gallery/uploads/IMG_5289.jpg",
+      "bytes": 2410545,
+      "sha256": "c757f88b02d2132fb9259042b88aa9d74c59d3c62f984fea02f527dfc10c5b64"
+    },
+    {
+      "path": "assets/gallery/uploads/IMG_5357.jpg",
+      "bytes": 2452320,
+      "sha256": "6f24add80ada2154779826c9769a951414ff826c590571bc03e46529849cefdd"
+    },
+    {
+      "path": "assets/gallery/uploads/IMG_5359.jpg",
+      "bytes": 2677773,
+      "sha256": "30ff2a19bf26184f0e6da511497f3cf63739704691b6cc8fb26b19a2130efcb9"
+    },
+    {
+      "path": "assets/gallery/uploads/IMG_5416.jpg",
+      "bytes": 7406603,
+      "sha256": "d20a5164f29b804aa21431e2c92705d51939e44ec133058468a494bcfd866222"
+    },
+    {
+      "path": "assets/gallery/uploads/IMG_5472.jpg",
+      "bytes": 3247627,
+      "sha256": "2ca2fa90e4da29ad03f269d1a748c8e3382a3ab17409a0296c5746d6522aa512"
+    },
+    {
+      "path": "assets/gallery/uploads/IMG_5475.jpg",
+      "bytes": 1613532,
+      "sha256": "f8dfa4de20f6205cfe38deb14d1d5531a2b86e83b9e4de656a9ed30b7c6ecf41"
+    },
+    {
+      "path": "assets/gallery/uploads/IMG_8561.jpeg",
+      "bytes": 601710,
+      "sha256": "f6eda122324336f6424da4928cdfe32a03741f3d5a9e3dd208bf050686034abe"
+    },
+    {
+      "path": "assets/gallery/uploads/IMG_8562.jpeg",
+      "bytes": 601549,
+      "sha256": "2f3b415588c0066825c6d37fbf915185f9821e2db9af2f41e5b13e82a2e320ac"
+    },
+    {
+      "path": "assets/gallery/uploads/IMG_8563.jpeg",
+      "bytes": 655803,
+      "sha256": "d830f27166550d7e35f9e902d268a32dbad11e942bf04f9274dd1d52fa4f8612"
+    },
+    {
+      "path": "assets/gallery/uploads/IMG_8564.jpeg",
+      "bytes": 527035,
+      "sha256": "1baff11b3cd90e5fd59d54e35a3296b7bb65a731baa8d047517acc6bc2cfd5da"
+    },
+    {
+      "path": "assets/gallery/uploads/IMG_8565.jpeg",
+      "bytes": 466428,
+      "sha256": "ecb6ba453a98b94300d2e8f3ec9114dc2cbc6d000ba3db9663687486a3caf906"
+    },
+    {
+      "path": "assets/gallery/uploads/IMG_8566.jpeg",
+      "bytes": 491840,
+      "sha256": "e9124f933986374cd2c8bb1eee83eba8f9ec6431aeb7ec8dfd8a844741aa836f"
+    },
+    {
+      "path": "assets/gallery/uploads/IMG_8568.jpeg",
+      "bytes": 658461,
+      "sha256": "d8895df1ff521a5665e239087d1c94c8fbdf472508eb5e66dad4016e62ed16aa"
+    },
+    {
+      "path": "assets/gallery/uploads/IMG_8569.jpeg",
+      "bytes": 601313,
+      "sha256": "1d08a3ba6f8ea6a25e2b0a502d51b95ec7698c5c120aa102bc611e1ba0821cb0"
+    },
+    {
+      "path": "assets/gallery/uploads/IMG_8570.jpeg",
+      "bytes": 634915,
+      "sha256": "3f170215fa39fe0eba86ece8a7a62228425d262232d8767d3de0a8a0282ef2d0"
+    },
+    {
+      "path": "assets/gallery/uploads/IMG_8571.jpeg",
+      "bytes": 661782,
+      "sha256": "d54c639e46c19a045f889aef4a52c406695ed745d607a5a31ac48aa8cfb51d43"
+    },
+    {
+      "path": "assets/gallery/uploads/IMG_8573.jpeg",
+      "bytes": 641098,
+      "sha256": "240ce312038a6bfa8652bce58113a0551de3998f0fae2762d2153466a6b1df31"
+    },
+    {
+      "path": "assets/gallery/uploads/IMG_8574.jpeg",
+      "bytes": 643577,
+      "sha256": "31d9a304ce39636b7731175374674fff16f80f0dfc7a6b7555d1b6d36ee944b0"
+    },
+    {
+      "path": "assets/gallery/uploads/IMG_8576.jpeg",
+      "bytes": 755657,
+      "sha256": "c653052e121489cb68518f36d0a98b6d743e5094556ff25d0f3bd48008f6b5e8"
+    },
+    {
+      "path": "assets/gallery/uploads/IMG_8577.jpeg",
+      "bytes": 653794,
+      "sha256": "babff7f2120a7f249d79d60d4b9ff80e84af4212d53dda9be745adcbae1d3c9e"
+    },
+    {
+      "path": "assets/gallery/uploads/atlanta.jfif",
+      "bytes": 154917,
+      "sha256": "7ce8f062750f62deef9ff3125f743a4aa69b3112a2799242917574fbdc56b24e"
+    },
+    {
+      "path": "assets/gallery/uploads/databricks-detroit-user-group-meeting.webp",
+      "bytes": 173844,
+      "sha256": "b5985a5754afc056fe2b70424d0c26b7258d775c280d263359abe1a48a3fea73"
+    },
+    {
+      "path": "assets/gallery/uploads/databricks1.jfif",
+      "bytes": 276776,
+      "sha256": "1f41225b64b63796db08cbc779a4ca8430a1e331203acbe526d29b25b47d275e"
+    },
+    {
+      "path": "assets/gallery/uploads/dayofdata.jpg",
+      "bytes": 217818,
+      "sha256": "20fdf192b64e6814d513688c98d7d7df8f3da00dac0a2f48befbcbf36b193504"
+    },
+    {
+      "path": "assets/gallery/uploads/dayofdatadetroit1.jfif",
+      "bytes": 254147,
+      "sha256": "abf1ddcccd448a6e0cdd88c5edea6547e9aa0a121f4c5b4c2a6de163d57c4541"
+    },
+    {
+      "path": "assets/gallery/uploads/dayofdatadetroit2.jfif",
+      "bytes": 192552,
+      "sha256": "07e7add5e67a6edc8bb8d2ea2ea511318f490aec2d47068697572a43c4ceaa01"
+    },
+    {
+      "path": "assets/gallery/uploads/dayofdatadetroit3.jfif",
+      "bytes": 226654,
+      "sha256": "7022c59f80b90bce926e0b677d763fb0b800e98cd360588c2cfb2f694944fcdc"
+    },
+    {
+      "path": "assets/gallery/uploads/dayofdatadetroit4.jfif",
+      "bytes": 229331,
+      "sha256": "e84856d18c722ed7b0a1b8f01695c03ded6c0cd3723cdfe8993a1fe3a182d477"
+    },
+    {
+      "path": "assets/gallery/uploads/dayofdatadetroit5.jfif",
+      "bytes": 190489,
+      "sha256": "305843d01d0655ce338682ee09126d20dd9f4d038d2a5b0dce9f43c4ddfb5d77"
+    },
+    {
+      "path": "assets/gallery/uploads/dayofdatadetroit6.jfif",
+      "bytes": 186735,
+      "sha256": "f5fd5e414719515ffd4133ad745536ca3b51728e71583ce0ad0533c374140f1d"
+    },
+    {
+      "path": "assets/gallery/uploads/dbx2.jfif",
+      "bytes": 217790,
+      "sha256": "e82bc838ae0e6513b7bef025602c0d147a3cb765b1f13648b94b0da0c6fc0efc"
+    },
+    {
+      "path": "assets/gallery/uploads/dbx4.jfif",
+      "bytes": 223137,
+      "sha256": "9fedd20d47906768ad4bf89f27f2ce682f4a41d0e3d76f774f1fa786833f8bee"
+    },
+    {
+      "path": "assets/gallery/uploads/enterprise-search-discovery-2026-speaker-badge.jpg",
+      "bytes": 703187,
+      "sha256": "546e0d3cf91ff61aba1137eb7d2acde9aa39f3ff3019ae3db576591e1ffca749"
+    },
+    {
+      "path": "assets/gallery/uploads/fabric.jpg",
+      "bytes": 4020986,
+      "sha256": "6e4899423987afb41db988c25ebc4613b64b7b43a9381086f149a2a0955cbc8c"
+    },
+    {
+      "path": "assets/gallery/uploads/great-lakes-summit-2026-group.jpg",
+      "bytes": 231684,
+      "sha256": "bf04765b690910a9ab87ef7fcc74ef36522039c07f64ac47466172cf038f258c"
+    },
+    {
+      "path": "assets/gallery/uploads/houston1.jfif",
+      "bytes": 225329,
+      "sha256": "e5d68c809af4851fbced5a7021310a67599259fdacdca5b89515d57717befc5b"
+    },
+    {
+      "path": "assets/gallery/uploads/houston2.jfif",
+      "bytes": 170610,
+      "sha256": "584752995bcac9c5baf71537ba345b09d2a174181675a08697d6d21e306c58a2"
+    },
+    {
+      "path": "assets/gallery/uploads/houston3.jfif",
+      "bytes": 167150,
+      "sha256": "c03bfe060587b7c9b09efd93deb9b85fc4a1f69b6f818dcb39df87da81d1cd3f"
+    },
+    {
+      "path": "assets/gallery/uploads/houston4.jfif",
+      "bytes": 170219,
+      "sha256": "20ae4b6cdb415b9c6b13ce4e0721e8f655d99f01c441a086a9ca573c8f4de1a2"
+    },
+    {
+      "path": "assets/gallery/uploads/mcaps-training-2025.jpg",
+      "bytes": 697856,
+      "sha256": "a383aab8caf2111d1e66407c5401bdef1805c31cce43cc5ca176c8baab170f9a"
+    },
+    {
+      "path": "assets/gallery/uploads/past-event-group.webp",
+      "bytes": 522002,
+      "sha256": "f0917539fe7a246743aa8320c6d3d5621d25e870777c03493b1e778799eccab6"
+    },
+    {
+      "path": "assets/gallery/uploads/richmond.jfif",
+      "bytes": 149944,
+      "sha256": "4b5c27223e556360a35aace19d471ccdda4da0ba55c1c6f2d54bb54515858f4f"
+    },
+    {
+      "path": "assets/gallery/uploads/td_class.jpg",
+      "bytes": 672725,
+      "sha256": "542a2e2622cdb787862acf00307c000d22f5eb6255efa383fb6fc2c82f8dae75"
+    },
+    {
+      "path": "assets/gallery/uploads/trine-2026-11-07-classroom.jpeg",
+      "bytes": 859894,
+      "sha256": "f76933e2442ba24014ac3a97de374d29c904bb39bfaf6c68a1dabbe724cd1bf0"
+    },
+    {
+      "path": "assets/gallery/uploads/trine-2026-11-07-group.jpeg",
+      "bytes": 840188,
+      "sha256": "15d6c3db8e4ff1bc4a27b11b97ca43a9d45088991d0327537ba0c9e255d2e9d1"
+    },
+    {
+      "path": "assets/gallery/uploads/womenindata1.jfif",
+      "bytes": 238822,
+      "sha256": "981989354132708a9fe5ed2f097d0c9bce5f1a9c9d475d6fe5be7f2de40c8a6c"
+    },
+    {
+      "path": "assets/gallery/uploads/womenindata2.jfif",
+      "bytes": 225691,
+      "sha256": "cf47d873d3fecbc21e8b29c0e7492dc926d52886ba5c9c4ce585546413dfbd2e"
+    },
+    {
+      "path": "assets/gallery/uploads/womenindata3.jfif",
+      "bytes": 170661,
+      "sha256": "db66c140af9e1f56e59d7af28499dda12f7d58b3332707331c1efefbc64598f2"
+    },
+    {
+      "path": "assets/gallery/uploads/womenindata4.jfif",
+      "bytes": 171566,
+      "sha256": "372b69aebafa534851bb9421b97b747272355326915020fdc7432733aa9b6691"
+    }
+  ]
+}
