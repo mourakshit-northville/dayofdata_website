@@ -215,3 +215,10 @@ This file is the durable operating log for the MouRakshit.com site agent.
 ## 2026-12-18 — Restore public gallery access for MVP review
 
 Mou reversed the private-gallery request and asked to keep both websites' galleries public through January 15, 2027. Restore the previous public photo pages, slideshows, catalogue and image files. Suspend authentication/private-storage work. Keep the review window in SITE_AGENT.md and revisit privacy with Mou afterward.
+
+
+## 2026-12-19 — Fabric User Group Tampa kickoff recording
+
+- Mou supplied https://www.youtube.com/watch?v=oiIWcD2evCE and confirmed this was her completed user-group presentation. YouTube's oEmbed/player metadata verifies the title “Fabric User Group Tampa - Kick Off,” Data Tech Florida channel, 1:01:37 duration, public visibility and embedding permission. The live start 2026-12-19T00:01:37Z is December 18, 2026 in Eastern time; the event thumbnail also states December 18 at 7:00 PM EST. The description identifies Microsoft Fabric User Group Tampa by Avanade.
+- Added the newest recording to Speaking with the existing responsive embedded-player style, a direct YouTube link and the verified event date. Added a delivered-session row and a short homepage speaking highlight. Used the organizer's event title without an unverified technical subtitle or playback offset.
+- Preserved earlier recordings and public gallery access. Local source validation covers unique anchors, the new embed/link, existing recordings, and unchanged gallery files. Preview and production results will be recorded in the associated pull request and task outcome.
