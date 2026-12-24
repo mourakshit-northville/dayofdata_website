@@ -230,3 +230,12 @@ Mou reversed the private-gallery request and asked to keep both websites' galler
 - Used a neutral event description and dated roadmap context. Removed the new video's automatic thumbnail/player from website cards, retaining a direct YouTube watch link, because the current remote thumbnail shows a roadmap slide.
 - The initial previews returned HTTP 200 and included the new recording and the previous Tampa kickoff recording. This revision keeps the website entry text-only; no presentation file is attached or uploaded.
 - Exact recording confirmation and final production publication are tracked separately. This preparation entry does not claim the pull request has merged or the site has been published.
+
+
+## 2026-12-24 — December 21 recording published
+
+- Mou's current request explicitly approved adding the latest recording to both websites, superseding the earlier hold. Published the prepared text-only recording entry without uploading slides, changing YouTube visibility or changing the YouTube thumbnail.
+- Recording: https://www.youtube.com/watch?v=lQjbIFR2gBs . The authenticated watch page showed the video as Unlisted, with a duration of 54:00.
+- Merged PR #72 as `648ff884ed7bbd7af7d0d1cf8c059d418fa63e35`. Vercel production deployment `dpl_243rPDdNGMLEPmjQHfp3FYwHcnSK` reached READY.
+- Verified https://www.mourakshit.com/ and https://www.mourakshit.com/speaking/ returned HTTP 200 and showed the December 21 entry. Direct watch links resolve to the approved video ID. The new entry has no remote YouTube thumbnail or automatic embedded player; prior recordings remain present.
+- No presentation file or new image was published. Existing photographs and gallery access remain unchanged.
