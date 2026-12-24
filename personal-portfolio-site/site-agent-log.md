@@ -222,3 +222,11 @@ Mou reversed the private-gallery request and asked to keep both websites' galler
 - Mou supplied https://www.youtube.com/watch?v=oiIWcD2evCE and confirmed this was her completed user-group presentation. YouTube's oEmbed/player metadata verifies the title “Fabric User Group Tampa - Kick Off,” Data Tech Florida channel, 1:01:37 duration, public visibility and embedding permission. The live start 2026-12-19T00:01:37Z is December 18, 2026 in Eastern time; the event thumbnail also states December 18 at 7:00 PM EST. The description identifies Microsoft Fabric User Group Tampa by Avanade.
 - Added the newest recording to Speaking with the existing responsive embedded-player style, a direct YouTube link and the verified event date. Added a delivered-session row and a short homepage speaking highlight. Used the organizer's event title without an unverified technical subtitle or playback offset.
 - Preserved earlier recordings and public gallery access. Local source validation covers unique anchors, the new embed/link, existing recordings, and unchanged gallery files. Preview and production results will be recorded in the associated pull request and task outcome.
+
+
+## 2026-12-24 — Prepare December 21 recording publication
+
+- Continued the existing December 21 recording update in the open pull request, preserving prior recordings, photographs and gallery access.
+- Used a neutral event description and dated roadmap context. Removed the new video's automatic thumbnail/player from website cards, retaining a direct YouTube watch link, because the current remote thumbnail shows a roadmap slide.
+- The initial previews returned HTTP 200 and included the new recording and the previous Tampa kickoff recording. This revision keeps the website entry text-only; no presentation file is attached or uploaded.
+- Exact recording confirmation and final production publication are tracked separately. This preparation entry does not claim the pull request has merged or the site has been published.
